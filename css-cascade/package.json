@@ -19,6 +19,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "playwright": "1.66.1",
     "typescript": "6.0.3"
   }
 }
