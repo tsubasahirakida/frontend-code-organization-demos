@@ -6,6 +6,11 @@ const port = Number(process.env.VRT_PORT ?? 6007)
 export default defineConfig({
   testDir: './vrt',
   reporter: 'line',
+  expect: {
+    // 1ピクセルの色がどこまで違っても「同じ」とみなすか。0 から 1 で、既定は 0.2。
+    // 既定のままだと、blue-700 を blue-800 に変えても失敗しない
+    toHaveScreenshot: { threshold: 0 },
+  },
   use: {
     baseURL: `http://localhost:${port}`,
     // 画面の大きさと配色を固定する。どちらかが違うと、画像が丸ごと変わる
