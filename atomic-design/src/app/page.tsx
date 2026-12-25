@@ -1,13 +1,13 @@
-import { FilterableTaskList } from '@/components/FilterableTaskList'
+import { FilterableTaskList } from '@/components/organisms/FilterableTaskList'
+import { ListTemplate } from '@/components/templates/ListTemplate'
 import { getTasks } from '@/lib/tasks'
 
 export default async function Page() {
   const tasks = await getTasks()
 
   return (
-    <>
-      <h1 className="page-title">タスク一覧</h1>
+    <ListTemplate title="タスク一覧">
       <FilterableTaskList tasks={tasks} />
-    </>
+    </ListTemplate>
   )
 }

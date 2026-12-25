@@ -1,7 +1,7 @@
 import { isOverdue } from '@/lib/isOverdue'
 import { PRIORITY_TEXT, STATUS_TEXT } from '@/lib/taskText'
 import type { Task } from '@/types/task'
-import { Badge } from './Badge'
+import { Badge } from '@/components/atoms/Badge'
 
 export function TaskBadges({ task }: { task: Task }) {
   return (

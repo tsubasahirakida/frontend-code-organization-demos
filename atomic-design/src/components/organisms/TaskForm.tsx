@@ -3,10 +3,10 @@
 import { useActionState } from 'react'
 import { createTask } from '@/lib/actions'
 import type { FormState } from '@/types/task'
-import { Button } from './Button'
-import { ErrorMessage } from './ErrorMessage'
-import { Select } from './Select'
-import { TextField } from './TextField'
+import { Button } from '@/components/atoms/Button'
+import { ErrorMessage } from '@/components/atoms/ErrorMessage'
+import { Select } from '@/components/molecules/Select'
+import { TextField } from '@/components/molecules/TextField'
 
 const initialState: FormState = {
   error: null,

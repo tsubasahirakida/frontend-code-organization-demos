@@ -1,8 +1,7 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Card } from '@/components/Card'
-import { StatusButtons } from '@/components/StatusButtons'
-import { TaskBadges } from '@/components/TaskBadges'
+import { StatusButtons } from '@/components/molecules/StatusButtons'
+import { TaskBadges } from '@/components/molecules/TaskBadges'
+import { DetailTemplate } from '@/components/templates/DetailTemplate'
 import { getTask } from '@/lib/tasks'
 
 export default async function Page({ params }: PageProps<'/tasks/[id]'>) {
@@ -13,17 +12,14 @@ export default async function Page({ params }: PageProps<'/tasks/[id]'>) {
   }
 
   return (
-    <>
-      <Link href="/" className="back-link">
-        一覧に戻る
-      </Link>
-      <Card>
-        <h1 className="page-title">{task.title}</h1>
-        <TaskBadges task={task} />
-      </Card>
-
-      <h2 className="section-title">状態を変える</h2>
-      <StatusButtons task={task} />
-    </>
+    <DetailTemplate
+      summary={
+        <>
+          <h1 className="page-title">{task.title}</h1>
+          <TaskBadges task={task} />
+        </>
+      }
+      actions={<StatusButtons task={task} />}
+    />
   )
 }

@@ -1,7 +1,7 @@
 import { changeStatus } from '@/lib/actions'
 import { STATUS_TEXT } from '@/lib/taskText'
 import type { Task } from '@/types/task'
-import { Button } from './Button'
+import { Button } from '@/components/atoms/Button'
 
 const STATUSES: Task['status'][] = ['todo', 'doing', 'done']
 
