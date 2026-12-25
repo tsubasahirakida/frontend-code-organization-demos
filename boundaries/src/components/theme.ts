@@ -1,7 +1,7 @@
 // 配色の選択。system は「OS に合わせる」
 export type Theme = 'system' | 'light' | 'dark'
 
-export const THEME_KEY = 'theme'
+const THEME_KEY = 'theme'
 
 // <head> に置くスクリプト。React が読み込まれる前に実行されるので、
 // 関数の読み込みには頼れず、文字列で書く
