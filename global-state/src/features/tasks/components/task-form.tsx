@@ -1,7 +1,8 @@
 'use client'
 
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useActionState } from 'react'
+import { useActionState, useEffect } from 'react'
 import { Button } from '@/components/button'
 import { cardClass } from '@/components/card'
 import { ErrorMessage } from '@/components/error-message'
@@ -17,26 +18,34 @@ const initialState: FormState = {
   dueDate: '',
   priority: 'medium',
   labels: '',
+  added: null,
 }
 
 export function TaskForm() {
   const router = useRouter()
   const notify = useNotify()
-  const [state, formAction, isPending] = useActionState(
-    async (prevState: FormState, formData: FormData) => {
-      const result = await createTask(prevState, formData)
-      if (result.error === null) {
-        notify('タスクを追加しました')
-        router.push('/')
-      }
-      return result
-    },
-    initialState,
-  )
+  // Server Action を直接渡す。JavaScript なしでも送信できる
+  const [state, formAction, isPending] = useActionState(createTask, initialState)
+
+  // 追加できたという結果が届いたら、通知を出して一覧へ移る
+  useEffect(() => {
+    if (state.added === null) return
+    notify('タスクを追加しました')
+    router.push('/')
+  }, [state, notify, router])
 
   return (
     <form action={formAction} className={`${cardClass} grid gap-4`}>
       {state.error && <ErrorMessage>{state.error}</ErrorMessage>}
+      {/* JavaScript なしでは移動しないので、ここで結果を伝える */}
+      {state.added !== null && (
+        <p>
+          「{state.added}」を追加しました。
+          <Link href="/" className="underline">
+            一覧へ
+          </Link>
+        </p>
+      )}
       <TextField
         label="タイトル"
         type="text"

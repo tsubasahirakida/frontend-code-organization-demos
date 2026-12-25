@@ -1,7 +1,7 @@
 'use server'
 
 import { revalidatePath } from 'next/cache'
-import type { FormState, Task } from '../types/task'
+import type { FormState, StatusState, Task } from '../types/task'
 import { MAX_LABEL_LENGTH, MAX_LABELS, parseLabels } from '../utils/labels'
 import { insertTask, updateTaskStatus } from './tasks'
 
@@ -9,11 +9,13 @@ export async function createTask(_prevState: FormState, formData: FormData): Pro
   const title = String(formData.get('title') ?? '').trim()
   const dueDate = String(formData.get('dueDate') ?? '')
   const priorityValue = formData.get('priority')
-  const priority = priorityValue === 'low' || priorityValue === 'high' ? priorityValue : 'medium'
+  const priority: Task['priority'] =
+    priorityValue === 'low' || priorityValue === 'high' ? priorityValue : 'medium'
 
   const labelsValue = String(formData.get('labels') ?? '')
   const labels = parseLabels(labelsValue)
-  const values: Omit<FormState, 'error'> = { title, dueDate, priority, labels: labelsValue }
+  // エラーのときは、入力した値をフォームに戻す
+  const values = { title, dueDate, priority, labels: labelsValue, added: null }
 
   if (title === '') {
     return { error: 'タイトルを入力してください', ...values }
@@ -30,15 +32,22 @@ export async function createTask(_prevState: FormState, formData: FormData): Pro
 
   insertTask({ title, priority, dueDate: dueDate || null, labels })
   revalidatePath('/')
-  // 通知を出してから移動したいので、移動はブラウザ側で行う
-  return { error: null, ...values }
+  // redirect せず、追加できたことを返す。通知と移動はブラウザ側で行う
+  return { error: null, title: '', dueDate: '', priority: 'medium', labels: '', added: title }
 }
 
-export async function changeStatus(id: string, status: Task['status']) {
+export async function changeStatus(
+  _prevState: StatusState,
+  formData: FormData,
+): Promise<StatusState> {
+  const id = String(formData.get('id'))
+  // 押されたボタンの name と value が、formData に入る
+  const status = formData.get('status')
   if (status !== 'todo' && status !== 'doing' && status !== 'done') {
-    return
+    return { changed: null }
   }
   updateTaskStatus(id, status)
   revalidatePath('/')
   revalidatePath(`/tasks/${id}`)
+  return { changed: status }
 }

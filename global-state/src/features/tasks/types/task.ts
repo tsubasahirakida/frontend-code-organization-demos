@@ -14,4 +14,11 @@ export type FormState = {
   dueDate: string
   priority: Task['priority']
   labels: string
+  // 追加できたときだけ、そのタイトルが入る
+  added: string | null
+}
+
+export type StatusState = {
+  // 変更できたときだけ、変更後の状態が入る
+  changed: Task['status'] | null
 }
