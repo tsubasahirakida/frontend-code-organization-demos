@@ -18,6 +18,11 @@ const eslintConfig = defineConfig([
       '@typescript-eslint/no-floating-promises': 'error',
     },
   },
+
+  // 調べるための console.log を残さない
+  { rules: { 'no-console': ['error', { allow: ['warn', 'error'] }] } },
+  // scripts/ は結果を画面に出すのが仕事なので外す。上の行より後ろに置く
+  { files: ['scripts/**'], rules: { 'no-console': 'off' } },
 ])
 
 export default eslintConfig
