@@ -23,11 +23,11 @@
   /* 枠線 */
   --color-line: light-dark(var(--color-gray-300), var(--color-gray-700));
   /* 主な操作、リンク、選択中 */
-  --color-primary: light-dark(var(--color-blue-600), var(--color-blue-400));
+  --color-primary: light-dark(var(--color-blue-700), var(--color-blue-400));
   /* primary の面に載せる文字 */
   --color-on-primary: light-dark(var(--color-white), var(--color-gray-950));
   --color-primary-subtle: light-dark(var(--color-blue-100), var(--color-blue-950));
-  --color-success: light-dark(var(--color-green-700), var(--color-green-400));
+  --color-success: light-dark(var(--color-green-800), var(--color-green-400));
   --color-success-subtle: light-dark(var(--color-green-100), var(--color-green-950));
   --color-warning: light-dark(var(--color-amber-700), var(--color-amber-400));
   /* エラー、期限切れ、優先度が高い */
