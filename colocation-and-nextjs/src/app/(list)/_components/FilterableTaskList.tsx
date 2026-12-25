@@ -1,7 +1,7 @@
 'use client'
 
-import { useTaskFilter } from '@/hooks/useTaskFilter'
 import type { Task } from '@/types/task'
+import { useTaskFilter } from '../_hooks/useTaskFilter'
 import { FilterBar } from './FilterBar'
 import { TaskList } from './TaskList'
 

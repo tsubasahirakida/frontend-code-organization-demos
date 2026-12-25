@@ -1,5 +1,5 @@
-import { FilterableTaskList } from '@/components/FilterableTaskList'
 import { getTasks } from '@/lib/tasks'
+import { FilterableTaskList } from './_components/FilterableTaskList'
 
 export default async function Page() {
   const tasks = await getTasks()

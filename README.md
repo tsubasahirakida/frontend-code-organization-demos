@@ -12,6 +12,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `flat-by-type/` | 第2章 種類で分ける | `components/` `hooks/` `lib/` `types/` に分けた版にラベルを追加。ラベル追加前後はタグ `flat-by-type-before-labels`、`flat-by-type-labels` |
 | `atomic-design/` | 第3章 Atomic Design | `components/` を `atoms/` `molecules/` `organisms/` `templates/` に分けた版にラベルを追加。タグ `atomic-design-before-labels`、`atomic-design-labels` |
 | `container-presentational/` | 第4章 Container と Presentational | 同じ一覧を3通りに分けて `/container`、`/hook`、`/server` に並べた版 |
+| `colocation-and-nextjs/` | 第5章 コロケーションと app/ の中の置き方 | 1つのルートでしか使わないものを、ルートの横の `_components/` に移した版 |
 
 ## 動かし方
 
