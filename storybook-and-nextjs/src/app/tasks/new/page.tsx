@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { createTask } from '@/features/tasks/api/actions'
 import { TaskForm } from '@/features/tasks/components/task-form'
 
 export default function Page() {
@@ -8,7 +9,7 @@ export default function Page() {
         一覧に戻る
       </Link>
       <h1 className="mb-4 text-page-title">タスクを追加</h1>
-      <TaskForm />
+      <TaskForm action={createTask} />
     </>
   )
 }

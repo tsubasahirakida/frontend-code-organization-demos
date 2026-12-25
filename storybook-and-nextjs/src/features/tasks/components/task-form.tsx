@@ -6,7 +6,6 @@ import { cardClass } from '@/components/card'
 import { ErrorMessage } from '@/components/error-message'
 import { Select } from '@/components/select'
 import { TextField } from '@/components/text-field'
-import { createTask } from '../api/actions'
 import type { FormState } from '../types/task'
 
 const initialState: FormState = {
@@ -17,8 +16,13 @@ const initialState: FormState = {
   labels: '',
 }
 
-export function TaskForm() {
-  const [state, formAction, isPending] = useActionState(createTask, initialState)
+type Props = {
+  // Server Action は呼び出す側から受け取る。このファイルはサーバのコードを import しない
+  action: (prevState: FormState, formData: FormData) => Promise<FormState>
+}
+
+export function TaskForm({ action }: Props) {
+  const [state, formAction, isPending] = useActionState(action, initialState)
 
   return (
     <form action={formAction} className={`${cardClass} grid gap-4`}>
