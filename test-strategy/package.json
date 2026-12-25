@@ -12,6 +12,7 @@
     "test:story": "vitest run --project storybook",
     "test:e2e": "playwright test",
     "test": "npm run test:unit && npm run test:story && npm run test:e2e",
+    "test:time": "node scripts/time-tests.mjs",
     "storybook": "storybook dev -p 6006 --disable-telemetry",
     "build-storybook": "storybook build --disable-telemetry",
     "vrt:test": "playwright test -c playwright.vrt.config.ts",
