@@ -1,4 +1,4 @@
-import { Button } from '@/components/Button'
+import { Button } from '@/components'
 import { changeStatus } from '../api/actions'
 import type { Task } from '../types/task'
 import { STATUS_TEXT } from '../utils/taskText'

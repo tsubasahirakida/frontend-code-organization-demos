@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Card } from '@/components/Card'
+import { Card } from '@/components'
 import type { Task } from '../types/task'
 import { TaskBadges } from './TaskBadges'
 
