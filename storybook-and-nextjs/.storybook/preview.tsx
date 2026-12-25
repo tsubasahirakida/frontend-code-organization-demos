@@ -1,8 +1,6 @@
 import addonA11y from '@storybook/addon-a11y'
 import addonDocs from '@storybook/addon-docs'
 import { definePreview } from '@storybook/nextjs-vite'
-import { sb } from 'storybook/test'
-sb.mock(import('../src/features/tasks/api/tasks.ts'))
 import { bodyClass } from '../src/components/body-class'
 import { applyTheme, type Theme } from '../src/components/theme'
 // アプリと同じ見た目にするために読み込む
