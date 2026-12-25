@@ -22,6 +22,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `tokens-in-css/` | 第12章 色と余白に名前を付ける | 色、角丸、ページの見出しに意味の名前を付け、`globals.css` の `@theme` にまとめた版。色のクラスを数えるスクリプトは `scripts/count-colors.mjs`。タグ `tokens-in-css-semantic` |
 | `dark-mode/` | 第13章 ダークモード | `light-dark()` で色に暗いときの値を足し、OS・ライト・ダークの3択を付けた版。値を読むスクリプトは `scripts/`。OS に合わせるだけの版はタグ `dark-mode-system`、`<head>` のスクリプトがない版は `dark-mode-toggle-no-script`、完成版は `dark-mode-toggle` |
 | `variants/` | 第14章 見た目の種類を管理する | `Button` と `Badge` の種類を cva の表にした版。三項演算子、cva、tailwind-merge、tailwind-variants の比較はタグ `variants-compare`、完成版は `variants-cva` |
+| `kinds-of-state/` | 第21章 状態の4種類 | `variants/` と同じアプリに、値がどこまで残るかを確かめる `scripts/lifetime.mjs` を足した版。タグ `kinds-of-state-done` |
 
 ## 動かし方
 
