@@ -3,7 +3,10 @@ import { expect, test } from '@playwright/test'
 
 // ビルドした Storybook の一覧から、story を全部取り出す
 const { entries } = JSON.parse(readFileSync('storybook-static/index.json', 'utf8'))
-const stories = Object.values<{ id: string; type: string }>(entries).filter((entry) => entry.type === 'story')
+// 'no-vrt' を付けた story(今日の日付を表示するもの)は撮らない
+const stories = Object.values<{ id: string; type: string; tags: string[] }>(entries).filter(
+  (entry) => entry.type === 'story' && !entry.tags.includes('no-vrt'),
+)
 
 for (const story of stories) {
   test(story.id, async ({ page }) => {

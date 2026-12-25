@@ -10,6 +10,14 @@ import { playwright } from '@vitest/browser-playwright';
 export default defineConfig({
   test: {
     projects: [
+      // 単体テスト。ブラウザは使わず、Node.js で関数を呼ぶ
+      {
+        extends: true,
+        test: {
+          name: 'unit',
+          include: ['src/**/*.test.ts'],
+        },
+      },
       {
         extends: true,
         plugins: [

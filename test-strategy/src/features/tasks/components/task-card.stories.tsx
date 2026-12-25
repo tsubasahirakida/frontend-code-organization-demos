@@ -1,3 +1,4 @@
+import { expect } from 'storybook/test'
 import preview from '../../../../.storybook/preview'
 import { sampleTask } from './sample-task'
 import { TaskCard } from './task-card'
@@ -34,5 +35,20 @@ export const Overdue = meta.story({
 export const WithLabels = meta.story({
   args: {
     task: { ...sampleTask, labels: ['経理', '急ぎ'] },
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('#経理')).toBeVisible()
+    await expect(canvas.getByText('#急ぎ')).toBeVisible()
+  },
+})
+
+// 期限が今日のタスク。表示に今日の日付が出て毎日変わるので、見た目の差分テストから外す
+export const DueToday = meta.story({
+  tags: ['no-vrt'],
+  args: {
+    task: { ...sampleTask, dueDate: new Date().toLocaleDateString('sv-SE') },
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.queryByText('期限切れ')).not.toBeInTheDocument()
   },
 })
