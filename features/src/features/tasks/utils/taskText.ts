@@ -1,4 +1,4 @@
-import type { Task } from '@/types/task'
+import type { Task } from '../types/task'
 
 export const STATUS_TEXT: Record<Task['status'], string> = {
   todo: '未着手',

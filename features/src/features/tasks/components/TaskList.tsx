@@ -1,5 +1,5 @@
-import type { Task } from '@/types/task'
-import { EmptyState } from './EmptyState'
+import { EmptyState } from '@/components/EmptyState'
+import type { Task } from '../types/task'
 import { TaskCard } from './TaskCard'
 
 export function TaskList({ tasks }: { tasks: Task[] }) {

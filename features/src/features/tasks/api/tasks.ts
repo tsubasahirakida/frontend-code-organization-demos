@@ -1,5 +1,5 @@
 import { connection } from 'next/server'
-import type { Task } from '@/types/task'
+import type { Task } from '../types/task'
 
 // DB の代わりの配列。サーバを再起動すると、この初期データに戻る
 const tasks: Task[] = [

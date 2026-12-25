@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { TaskForm } from '@/components/TaskForm'
+import { TaskForm } from '@/features/tasks/components/TaskForm'
 
 export default function Page() {
   return (

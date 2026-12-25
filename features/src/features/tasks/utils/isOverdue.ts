@@ -1,4 +1,4 @@
-import type { Task } from '@/types/task'
+import type { Task } from '../types/task'
 
 export function isOverdue(task: Task) {
   const today = new Date().toLocaleDateString('sv-SE')

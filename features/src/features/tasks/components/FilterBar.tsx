@@ -1,7 +1,7 @@
-import type { StatusFilter } from '@/hooks/useTaskFilter'
-import { STATUS_TEXT } from '@/lib/taskText'
-import { Button } from './Button'
-import { TextField } from './TextField'
+import { Button } from '@/components/Button'
+import { TextField } from '@/components/TextField'
+import type { StatusFilter } from '../hooks/useTaskFilter'
+import { STATUS_TEXT } from '../utils/taskText'
 
 const STATUS_OPTIONS: { value: StatusFilter; text: string }[] = [
   { value: 'all', text: 'すべて' },

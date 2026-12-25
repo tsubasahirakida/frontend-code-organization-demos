@@ -1,6 +1,6 @@
 import Link from 'next/link'
-import type { Task } from '@/types/task'
-import { Card } from './Card'
+import { Card } from '@/components/Card'
+import type { Task } from '../types/task'
 import { TaskBadges } from './TaskBadges'
 
 export function TaskCard({ task }: { task: Task }) {

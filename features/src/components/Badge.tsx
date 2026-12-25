@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react'
-import type { Task } from '@/types/task'
+
+// 色の名前。共有のコンポーネントは features/ の型を import しない
+type Tone = 'todo' | 'doing' | 'done' | 'low' | 'medium' | 'high' | 'overdue'
 
 type Props = {
-  tone: Task['status'] | Task['priority'] | 'overdue'
+  tone: Tone
   children: ReactNode
 }
 

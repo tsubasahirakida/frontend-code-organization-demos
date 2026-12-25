@@ -2,7 +2,7 @@
 
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
-import type { FormState, Task } from '@/types/task'
+import type { FormState, Task } from '../types/task'
 import { insertTask, updateTaskStatus } from './tasks'
 
 export async function createTask(_prevState: FormState, formData: FormData): Promise<FormState> {
