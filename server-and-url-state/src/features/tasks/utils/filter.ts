@@ -1,23 +1,35 @@
-import { createLoader, createSerializer, type inferParserType, parseAsString, parseAsStringLiteral } from 'nuqs/server'
 import type { Task } from '../types/task'
 
-const STATUS_FILTERS = ['all', 'todo', 'doing', 'done'] as const
+export type StatusFilter = 'all' | Task['status']
 
-// 値の型、既定値、知らない値の扱いを、1か所で宣言する
-export const filterParsers = {
-  status: parseAsStringLiteral(STATUS_FILTERS).withDefault('all'),
-  keyword: parseAsString.withDefault(''),
+export type Filter = {
+  status: StatusFilter
+  keyword: string
   // 空文字は「すべてのラベル」
-  label: parseAsString.withDefault(''),
+  label: string
 }
 
-export const filterUrlKeys = { keyword: 'q' }
+type SearchParams = Record<string, string | string[] | undefined>
 
-export const loadFilter = createLoader(filterParsers, { urlKeys: filterUrlKeys })
-export const toQuery = createSerializer(filterParsers, { urlKeys: filterUrlKeys })
+// URL は利用者が自由に書けるので、知らない値は既定値にする
+export function parseFilter(params: SearchParams): Filter {
+  const { status, q, label } = params
+  return {
+    status: status === 'todo' || status === 'doing' || status === 'done' ? status : 'all',
+    keyword: typeof q === 'string' ? q : '',
+    label: typeof label === 'string' ? label : '',
+  }
+}
 
-export type Filter = inferParserType<typeof filterParsers>
-export type StatusFilter = Filter['status']
+// 既定値は URL に書かない
+export function toQuery({ status, keyword, label }: Filter) {
+  const params = new URLSearchParams()
+  if (status !== 'all') params.set('status', status)
+  if (keyword !== '') params.set('q', keyword)
+  if (label !== '') params.set('label', label)
+  const query = params.toString()
+  return query === '' ? '' : `?${query}`
+}
 
 export function filterTasks(tasks: Task[], { status, keyword, label }: Filter) {
   return tasks.filter(
