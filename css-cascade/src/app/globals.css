@@ -76,6 +76,11 @@ body {
   border-color: #2563eb;
 }
 
+.button-current {
+  color: #ffffff !important;
+  background: #2563eb !important;
+}
+
 .button:disabled {
   color: #6b7280;
   background: #f3f4f6;
@@ -87,12 +92,6 @@ body {
   color: #ffffff;
   background: #2563eb;
   border-color: #2563eb;
-}
-
-/* 今の状態のボタンを青くしたい（詳細度 0-1-0） */
-.button-current {
-  color: #ffffff;
-  background: #2563eb;
 }
 
 .input {
