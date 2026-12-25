@@ -1,7 +1,7 @@
 import Link from 'next/link'
-import { Card } from '@/components/Card'
+import { Card } from '@/components/card'
 import type { Task } from '../types/task'
-import { TaskBadges } from './TaskBadges'
+import { TaskBadges } from './task-badges'
 
 export function TaskCard({ task }: { task: Task }) {
   return (

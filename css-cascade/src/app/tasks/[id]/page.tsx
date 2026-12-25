@@ -1,9 +1,9 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Card } from '@/components/Card'
+import { Card } from '@/components/card'
 import { getTask } from '@/features/tasks/api/tasks'
-import { StatusButtons } from '@/features/tasks/components/StatusButtons'
-import { TaskBadges } from '@/features/tasks/components/TaskBadges'
+import { StatusButtons } from '@/features/tasks/components/status-buttons'
+import { TaskBadges } from '@/features/tasks/components/task-badges'
 
 export default async function Page({ params }: PageProps<'/tasks/[id]'>) {
   const { id } = await params

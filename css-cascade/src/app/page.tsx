@@ -1,5 +1,5 @@
 import { getTasks } from '@/features/tasks/api/tasks'
-import { FilterableTaskList } from '@/features/tasks/components/FilterableTaskList'
+import { FilterableTaskList } from '@/features/tasks/components/filterable-task-list'
 
 export default async function Page() {
   const tasks = await getTasks()

@@ -1,10 +1,10 @@
 'use client'
 
 import { useActionState } from 'react'
-import { Button } from '@/components/Button'
-import { ErrorMessage } from '@/components/ErrorMessage'
-import { Select } from '@/components/Select'
-import { TextField } from '@/components/TextField'
+import { Button } from '@/components/button'
+import { ErrorMessage } from '@/components/error-message'
+import { Select } from '@/components/select'
+import { TextField } from '@/components/text-field'
 import { createTask } from '../api/actions'
 import type { FormState } from '../types/task'
 
