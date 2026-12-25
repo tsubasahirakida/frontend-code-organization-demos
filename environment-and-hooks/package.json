@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint --max-warnings 0",
     "knip": "knip && knip --cycles",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -47,7 +47,7 @@
   },
   "lint-staged": {
     "*.{js,mjs,ts,tsx}": [
-      "eslint --fix",
+      "eslint --fix --max-warnings 0 --no-warn-ignored",
       "prettier --write"
     ],
     "*.{css,json,md,yml}": "prettier --write"
