@@ -1,4 +1,6 @@
-/* タスクのカードの余白を広げたい */
-.card {
-  padding: 20px;
+@layer overrides {
+  /* タスクのカードの余白を広げたい */
+  .card {
+    padding: 20px;
+  }
 }
