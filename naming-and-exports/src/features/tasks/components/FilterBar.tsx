@@ -1,6 +1,6 @@
-import { Button } from '@/components'
-import { Select } from '@/components'
-import { TextField } from '@/components'
+import { Button } from '@/components/Button'
+import { Select } from '@/components/Select'
+import { TextField } from '@/components/TextField'
 import type { StatusFilter } from '../hooks/useTaskFilter'
 import { STATUS_TEXT } from '../utils/taskText'
 

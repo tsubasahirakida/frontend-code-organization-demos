@@ -1,4 +1,4 @@
-import { EmptyState } from '@/components'
+import { EmptyState } from '@/components/EmptyState'
 import type { Task } from '../types/task'
 import { TaskCard } from './TaskCard'
 

@@ -1,4 +1,4 @@
-import { Badge } from '@/components'
+import { Badge } from '@/components/Badge'
 import type { Task } from '../types/task'
 import { isOverdue } from '../utils/isOverdue'
 import { PRIORITY_TEXT, STATUS_TEXT } from '../utils/taskText'

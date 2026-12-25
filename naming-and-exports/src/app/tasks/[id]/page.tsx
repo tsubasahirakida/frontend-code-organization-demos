@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Card } from '@/components'
+import { Card } from '@/components/Card'
 import { getTask } from '@/features/tasks/api/tasks'
 import { StatusButtons } from '@/features/tasks/components/StatusButtons'
 import { TaskBadges } from '@/features/tasks/components/TaskBadges'
