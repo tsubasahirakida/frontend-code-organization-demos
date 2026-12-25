@@ -17,6 +17,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `feature-sliced-design/` | 第7章 Feature-Sliced Design | FSD の層とスライスに作り変え、Next.js の `app/` をプロジェクトのルートに置いた版にラベルを追加。タグ `feature-sliced-design-before-labels`、`feature-sliced-design-labels` |
 | `choosing-structure/` | 第8章 4つの置き方を比べる | アプリはなし。4つの置き方のタグから数字を出すスクリプトと、その結果 |
 | `naming-and-exports/` | 第9章 ファイル名、export、index.ts | `features/` のラベル追加版のファイル名を kebab-case にした版。barrel の実験はタグ `naming-and-exports-barrel`、`-barrel-log`、`-barrel-sideeffects`、`-mixed-barrel`(ビルドが失敗する版)。完成版はタグ `naming-and-exports-kebab` |
+| `css-cascade/` | 第10章 グローバル CSS で起きること | `globals.css` を `@layer` で分けた版。名前の衝突、読み込み順、詳細度の実験はコミット履歴で追える。値を読むスクリプトは `scripts/`。タグ `css-cascade-layers` |
 
 ## 動かし方
 
