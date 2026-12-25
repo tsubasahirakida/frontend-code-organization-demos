@@ -20,6 +20,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `css-cascade/` | 第10章 グローバル CSS で起きること | `globals.css` を `@layer` で分けた版。名前の衝突、読み込み順、詳細度の実験はコミット履歴で追える。値を読むスクリプトは `scripts/`。タグ `css-cascade-layers` |
 | `choosing-css/` | 第11章 CSS Modules、Tailwind、CSS-in-JS | アプリ全体を Tailwind CSS 4 に書き換えた版(タグ `choosing-css-tailwind`)。同じボタンを3通りに書いた比較はタグ `choosing-css-buttons` |
 | `tokens-in-css/` | 第12章 色と余白に名前を付ける | 色、角丸、ページの見出しに意味の名前を付け、`globals.css` の `@theme` にまとめた版。色のクラスを数えるスクリプトは `scripts/count-colors.mjs`。タグ `tokens-in-css-semantic` |
+| `dark-mode/` | 第13章 ダークモード | `light-dark()` で色に暗いときの値を足し、OS・ライト・ダークの3択を付けた版。値を読むスクリプトは `scripts/`。OS に合わせるだけの版はタグ `dark-mode-system`、`<head>` のスクリプトがない版は `dark-mode-toggle-no-script`、完成版は `dark-mode-toggle` |
 
 ## 動かし方
 
