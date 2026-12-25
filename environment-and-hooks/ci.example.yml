@@ -1,0 +1,22 @@
+# GitHub Actions の workflow の例。アプリのリポジトリでは .github/workflows/ci.yml に置く
+# このデモのリポジトリでは実行していない
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      HUSKY: 0 # CI では Git フックを入れない
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
