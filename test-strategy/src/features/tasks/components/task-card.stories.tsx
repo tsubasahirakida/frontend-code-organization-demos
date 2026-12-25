@@ -30,6 +30,9 @@ export const Overdue = meta.story({
   args: {
     task: { ...sampleTask, dueDate: '2026-01-10' },
   },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('期限切れ')).toBeVisible()
+  },
 })
 
 export const WithLabels = meta.story({

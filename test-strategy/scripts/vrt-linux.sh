@@ -18,6 +18,8 @@ docker run --rm --ipc=host \
     npm run build-storybook &&
     npm run vrt:test -- "$@"
     status=$?
+    # 基準の画像と、失敗したときの差分の画像を手元に書き戻す
     cp -r vrt /src/
+    if [ -d test-results ]; then cp -r test-results /src/; fi
     exit $status
   ' sh "$@"

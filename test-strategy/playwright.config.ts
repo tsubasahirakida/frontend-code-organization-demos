@@ -11,6 +11,8 @@ export default defineConfig({
   webServer: {
     command: `npm run build && npm run start -- -p ${port}`,
     url: `http://localhost:${port}`,
+    // 既定は60秒。command にビルドも含むので、遅い CI でも足りるように延ばす
+    timeout: 120_000,
     // すでに動いているサーバを使うと、別のアプリや古いビルドを試してしまう
     reuseExistingServer: false,
   },
