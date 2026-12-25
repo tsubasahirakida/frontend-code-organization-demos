@@ -5,6 +5,15 @@
   color-scheme: light dark;
 }
 
+/* 利用者が選んだときは、OS の設定より優先する */
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
 /*
  * 意味の名前。コンポーネントは、ここで付けた名前だけを使う。
  * light-dark() の1つ目が明るいとき、2つ目が暗いときの値。

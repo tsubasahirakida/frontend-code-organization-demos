@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { ThemeSelect } from './theme-select'
 
 export function Header() {
   return (
@@ -6,10 +7,11 @@ export function Header() {
       <Link href="/" className="font-bold text-foreground">
         タスク管理
       </Link>
-      <nav>
+      <nav className="flex items-center gap-4">
         <Link href="/tasks/new" className="text-primary underline">
           タスクを追加
         </Link>
+        <ThemeSelect />
       </nav>
     </header>
   )
