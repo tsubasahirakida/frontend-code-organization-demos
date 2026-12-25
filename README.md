@@ -14,6 +14,8 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `container-presentational/` | 第4章 Container と Presentational | 同じ一覧を3通りに分けて `/container`、`/hook`、`/server` に並べた版 |
 | `colocation-and-nextjs/` | 第5章 コロケーションと app/ の中の置き方 | 1つのルートでしか使わないものを、ルートの横の `_components/` に移した版 |
 | `features/` | 第6章 機能で分ける | タスク機能を `src/features/tasks/` にまとめた版にラベルを追加し、2つ目の機能 `features/summary/` を足した版。タグ `features-before-labels`、`features-labels`、`features-summary` |
+| `feature-sliced-design/` | 第7章 Feature-Sliced Design | FSD の層とスライスに作り変え、Next.js の `app/` をプロジェクトのルートに置いた版にラベルを追加。タグ `feature-sliced-design-before-labels`、`feature-sliced-design-labels` |
+| `choosing-structure/` | 第8章 4つの置き方を比べる | アプリはなし。4つの置き方のタグから数字を出すスクリプトと、その結果 |
 
 ## 動かし方
 
