@@ -13,6 +13,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `atomic-design/` | 第3章 Atomic Design | `components/` を `atoms/` `molecules/` `organisms/` `templates/` に分けた版にラベルを追加。タグ `atomic-design-before-labels`、`atomic-design-labels` |
 | `container-presentational/` | 第4章 Container と Presentational | 同じ一覧を3通りに分けて `/container`、`/hook`、`/server` に並べた版 |
 | `colocation-and-nextjs/` | 第5章 コロケーションと app/ の中の置き方 | 1つのルートでしか使わないものを、ルートの横の `_components/` に移した版 |
+| `features/` | 第6章 機能で分ける | タスク機能を `src/features/tasks/` にまとめた版にラベルを追加し、2つ目の機能 `features/summary/` を足した版。タグ `features-before-labels`、`features-labels`、`features-summary` |
 
 ## 動かし方
 
