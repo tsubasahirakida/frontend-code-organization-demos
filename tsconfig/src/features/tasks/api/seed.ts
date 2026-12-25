@@ -1,4 +1,4 @@
-import type { Task } from '../types/task'
+import type { Task } from '../types/task.ts'
 
 // 初期データ。アプリ(tasks.ts)と scripts/ の両方から読むので、next/server に依存しないファイルに置く
 export const seedTasks: Task[] = [

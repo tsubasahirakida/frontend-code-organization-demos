@@ -1,4 +1,4 @@
-import type { Task } from '../types/task'
+import type { Task } from '../types/task.ts'
 
 export type StatusFilter = 'all' | Task['status']
 
