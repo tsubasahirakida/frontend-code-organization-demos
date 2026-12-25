@@ -5,4 +5,5 @@ export type FormState = {
   title: string
   dueDate: string
   priority: Task['priority']
+  labels: string
 }

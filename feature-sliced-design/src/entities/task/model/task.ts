@@ -4,5 +4,6 @@ export type Task = {
   status: 'todo' | 'doing' | 'done'
   priority: 'low' | 'medium' | 'high'
   dueDate: string | null
+  labels: string[]
   createdAt: string
 }

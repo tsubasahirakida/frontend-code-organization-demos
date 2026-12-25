@@ -10,6 +10,7 @@ const initialState: FormState = {
   title: '',
   dueDate: '',
   priority: 'medium',
+  labels: '',
 }
 
 export function TaskForm() {
@@ -32,6 +33,12 @@ export function TaskForm() {
         <option value="medium">中</option>
         <option value="high">高</option>
       </Select>
+      <TextField
+        label="ラベル(カンマか読点で区切る)"
+        type="text"
+        name="labels"
+        defaultValue={state.labels}
+      />
       <Button type="submit" variant="primary" disabled={isPending}>
         {isPending ? '追加しています...' : '追加する'}
       </Button>
