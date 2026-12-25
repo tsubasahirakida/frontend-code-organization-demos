@@ -11,6 +11,8 @@ export default definePreview({
   parameters: {
     // Storybook の余白をなくし、下の decorator の地の色を端まで出す
     layout: 'fullscreen',
+    // next/navigation の useRouter などを、App Router のものとして動かす
+    nextjs: { appDirectory: true },
     // アクセシビリティの違反があったら、テストを失敗させる(既定は 'todo')
     a11y: { test: 'error' },
     controls: {
