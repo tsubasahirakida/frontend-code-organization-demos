@@ -10,6 +10,8 @@ export default defineMain({
     '@storybook/addon-docs',
   ],
   framework: '@storybook/nextjs-vite',
+  // 匿名の利用データを送らない
+  core: { disableTelemetry: true },
   // Storybook は Vite で動くので、next.config.ts の Turbopack のローダーは使われない。
   // Tailwind CSS は Vite のプラグインで処理する
   async viteFinal(config) {
