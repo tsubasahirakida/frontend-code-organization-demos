@@ -11,7 +11,8 @@
     "build-storybook": "storybook build --disable-telemetry",
     "vrt:test": "playwright test -c playwright.vrt.config.ts",
     "vrt": "npm run build-storybook && npm run vrt:test",
-    "vrt:update": "npm run build-storybook && npm run vrt:test -- --update-snapshots"
+    "vrt:update": "npm run build-storybook && npm run vrt:test -- --update-snapshots",
+    "vrt:linux": "sh scripts/vrt-linux.sh"
   },
   "dependencies": {
     "class-variance-authority": "0.7.1",
