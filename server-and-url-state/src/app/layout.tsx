@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { NuqsAdapter } from 'nuqs/adapters/next/app'
 import { Header } from '@/components/header'
 import { themeScript } from '@/components/theme'
 import './globals.css'
@@ -16,8 +17,10 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="bg-background font-[system-ui,sans-serif] leading-[normal] text-foreground">
-        <Header />
-        <main className="mx-auto max-w-180 p-6">{children}</main>
+        <NuqsAdapter>
+          <Header />
+          <main className="mx-auto max-w-180 p-6">{children}</main>
+        </NuqsAdapter>
       </body>
     </html>
   )

@@ -1,4 +1,3 @@
-import type { Ref } from 'react'
 import { Button } from '@/components/button'
 import { Select } from '@/components/select'
 import { TextField } from '@/components/text-field'
@@ -15,10 +14,8 @@ const STATUS_OPTIONS: { value: StatusFilter; text: string }[] = [
 type Props = {
   status: StatusFilter
   onStatusChange: (status: StatusFilter) => void
-  keywordRef: Ref<HTMLInputElement>
-  defaultKeyword: string
-  onKeywordChange: () => void
-  onKeywordBlur: () => void
+  keyword: string
+  onKeywordChange: (keyword: string) => void
   labels: string[]
   label: string
   onLabelChange: (label: string) => void
@@ -27,10 +24,8 @@ type Props = {
 export function FilterBar({
   status,
   onStatusChange,
-  keywordRef,
-  defaultKeyword,
+  keyword,
   onKeywordChange,
-  onKeywordBlur,
   labels,
   label,
   onLabelChange,
@@ -47,13 +42,11 @@ export function FilterBar({
         </Button>
       ))}
       <TextField
-        ref={keywordRef}
         type="search"
         placeholder="キーワードで絞り込む"
         aria-label="キーワード"
-        defaultValue={defaultKeyword}
-        onChange={onKeywordChange}
-        onBlur={onKeywordBlur}
+        value={keyword}
+        onChange={(e) => onKeywordChange(e.target.value)}
       />
       <Select aria-label="ラベル" value={label} onChange={(e) => onLabelChange(e.target.value)}>
         <option value="">すべてのラベル</option>
