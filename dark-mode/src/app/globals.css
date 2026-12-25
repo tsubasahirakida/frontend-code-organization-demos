@@ -1,24 +1,38 @@
 @import 'tailwindcss';
 
+/* ブラウザの部品(入力欄、スクロールバーなど)も、OS の配色に合わせる */
+:root {
+  color-scheme: light dark;
+}
+
 /*
  * 意味の名前。コンポーネントは、ここで付けた名前だけを使う。
- * 右辺は素の値の名前(Tailwind の既定のパレット)。
+ * light-dark() の1つ目が明るいとき、2つ目が暗いときの値。
  */
 @theme {
-  --color-background: var(--color-gray-50); /* ページの地の色 */
-  --color-surface: var(--color-white); /* カード、ヘッダー、入力欄の面 */
-  --color-subtle: var(--color-gray-100); /* 控えめな面(無効のボタン、未着手のバッジ) */
-  --color-foreground: var(--color-gray-800); /* 本文の文字 */
-  --color-muted: var(--color-gray-500); /* 補足の文字 */
-  --color-line: var(--color-gray-300); /* 枠線 */
-  --color-primary: var(--color-blue-600); /* 主な操作、リンク、選択中 */
-  --color-on-primary: var(--color-white); /* primary の面に載せる文字 */
-  --color-primary-subtle: var(--color-blue-100);
-  --color-success: var(--color-green-700);
-  --color-success-subtle: var(--color-green-100);
-  --color-warning: var(--color-amber-700);
-  --color-danger: var(--color-red-600); /* エラー、期限切れ、優先度が高い */
-  --color-on-danger: var(--color-white);
+  /* ページの地の色 */
+  --color-background: light-dark(var(--color-gray-50), var(--color-gray-950));
+  /* カード、ヘッダー、入力欄の面 */
+  --color-surface: light-dark(var(--color-white), var(--color-gray-900));
+  /* 控えめな面(無効のボタン、未着手のバッジ) */
+  --color-subtle: light-dark(var(--color-gray-100), var(--color-gray-800));
+  /* 本文の文字 */
+  --color-foreground: light-dark(var(--color-gray-800), var(--color-gray-100));
+  /* 補足の文字 */
+  --color-muted: light-dark(var(--color-gray-500), var(--color-gray-400));
+  /* 枠線 */
+  --color-line: light-dark(var(--color-gray-300), var(--color-gray-700));
+  /* 主な操作、リンク、選択中 */
+  --color-primary: light-dark(var(--color-blue-600), var(--color-blue-400));
+  /* primary の面に載せる文字 */
+  --color-on-primary: light-dark(var(--color-white), var(--color-gray-950));
+  --color-primary-subtle: light-dark(var(--color-blue-100), var(--color-blue-950));
+  --color-success: light-dark(var(--color-green-700), var(--color-green-400));
+  --color-success-subtle: light-dark(var(--color-green-100), var(--color-green-950));
+  --color-warning: light-dark(var(--color-amber-700), var(--color-amber-400));
+  /* エラー、期限切れ、優先度が高い */
+  --color-danger: light-dark(var(--color-red-600), var(--color-red-400));
+  --color-on-danger: light-dark(var(--color-white), var(--color-gray-950));
 
   --radius-control: var(--radius-md); /* ボタン、入力欄 */
   --radius-card: var(--radius-lg); /* カード、空の一覧 */
