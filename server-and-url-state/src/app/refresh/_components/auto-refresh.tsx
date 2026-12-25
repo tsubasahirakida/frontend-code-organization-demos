@@ -8,7 +8,10 @@ export function AutoRefresh({ intervalMs }: { intervalMs: number }) {
   const router = useRouter()
 
   useEffect(() => {
-    const id = setInterval(() => router.refresh(), intervalMs)
+    // タイマーは裏のタブでも動くので、画面が見えているときだけ取り直す
+    const id = setInterval(() => {
+      if (document.visibilityState === 'visible') router.refresh()
+    }, intervalMs)
     return () => clearInterval(id)
   }, [router, intervalMs])
 
