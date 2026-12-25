@@ -10,6 +10,9 @@ export function TaskBadges({ task }: { task: Task }) {
       <Badge tone={task.priority}>優先度 {PRIORITY_TEXT[task.priority]}</Badge>
       {task.dueDate && <span className="due-date">期限 {task.dueDate}</span>}
       {isOverdue(task) && <Badge tone="overdue">期限切れ</Badge>}
+      {task.labels.map((label) => (
+        <Badge key={label}>#{label}</Badge>
+      ))}
     </div>
   )
 }
