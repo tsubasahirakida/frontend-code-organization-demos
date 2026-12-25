@@ -7,7 +7,7 @@ export function TaskList({ tasks }: { tasks: Task[] }) {
     return <EmptyState>該当するタスクはありません</EmptyState>
   }
   return (
-    <ul className="task-list">
+    <ul className="my-4 grid gap-3">
       {tasks.map((task) => (
         <TaskCard key={task.id} task={task} />
       ))}

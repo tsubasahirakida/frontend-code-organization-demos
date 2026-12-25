@@ -31,7 +31,7 @@ export function FilterBar({
   onLabelChange,
 }: Props) {
   return (
-    <div className="filter-bar">
+    <div className="mb-4 flex flex-wrap gap-2">
       {STATUS_OPTIONS.map((option) => (
         <Button
           key={option.value}

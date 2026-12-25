@@ -2,6 +2,7 @@
 
 import { useActionState } from 'react'
 import { Button } from '@/components/button'
+import { cardClass } from '@/components/card'
 import { ErrorMessage } from '@/components/error-message'
 import { Select } from '@/components/select'
 import { TextField } from '@/components/text-field'
@@ -20,7 +21,7 @@ export function TaskForm() {
   const [state, formAction, isPending] = useActionState(createTask, initialState)
 
   return (
-    <form action={formAction} className="card form">
+    <form action={formAction} className={`${cardClass} grid gap-4`}>
       {state.error && <ErrorMessage>{state.error}</ErrorMessage>}
       <TextField
         label="タイトル"

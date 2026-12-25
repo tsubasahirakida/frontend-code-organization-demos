@@ -7,7 +7,7 @@ const STATUSES: Task['status'][] = ['todo', 'doing', 'done']
 
 export function StatusButtons({ task }: { task: Task }) {
   return (
-    <div className="button-group">
+    <div className="flex gap-2">
       {STATUSES.map((status) => (
         <form key={status} action={changeStatus.bind(null, task.id, status)}>
           <Button type="submit" disabled={task.status === status}>

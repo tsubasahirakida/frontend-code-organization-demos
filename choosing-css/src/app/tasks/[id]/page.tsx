@@ -14,15 +14,15 @@ export default async function Page({ params }: PageProps<'/tasks/[id]'>) {
 
   return (
     <>
-      <Link href="/" className="back-link">
+      <Link href="/" className="mb-4 inline-block text-blue-600 underline">
         一覧に戻る
       </Link>
       <Card>
-        <h1 className="page-title">{task.title}</h1>
+        <h1 className="mb-4 text-2xl/[normal] font-bold">{task.title}</h1>
         <TaskBadges task={task} />
       </Card>
 
-      <h2 className="section-title">状態を変える</h2>
+      <h2 className="mt-6 mb-2 text-base/[normal] font-bold">状態を変える</h2>
       <StatusButtons task={task} />
     </>
   )
