@@ -1,6 +1,14 @@
 'use client'
 
-import { createContext, type ReactNode, useCallback, useContext, useEffect, useRef, useState } from 'react'
+import {
+  createContext,
+  type ReactNode,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+} from 'react'
 
 const SHOW_MS = 4000
 
@@ -33,7 +41,9 @@ export function NotificationProvider({ children }: { children: ReactNode }) {
       {/* 読み上げソフトに伝わるように、枠はいつも置いておく */}
       <div role="status" className="fixed right-4 bottom-4">
         {message && (
-          <p className="rounded-control border border-line bg-surface px-4 py-3 shadow-lg">{message}</p>
+          <p className="rounded-control border border-line bg-surface px-4 py-3 shadow-lg">
+            {message}
+          </p>
         )}
       </div>
     </NotifyContext>

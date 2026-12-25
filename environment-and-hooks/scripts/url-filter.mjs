@@ -55,7 +55,9 @@ console.log('# 外からの URL の変更')
 await open('/?q=%E6%9B%B4%E6%96%B0')
 await page.getByRole('link', { name: 'タスク管理', exact: true }).click()
 await wait(1500)
-console.log(`ヘッダーのリンク: ${where()} 入力欄=${JSON.stringify(await keyword().inputValue())} ${await cards()}件`)
+console.log(
+  `ヘッダーのリンク: ${where()} 入力欄=${JSON.stringify(await keyword().inputValue())} ${await cards()}件`,
+)
 
 console.log('# 知らない値')
 await open('/?status=deleted&label=a&label=b')

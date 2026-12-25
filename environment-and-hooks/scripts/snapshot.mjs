@@ -7,9 +7,22 @@ import { chromium } from 'playwright'
 
 const base = process.argv[2] ?? 'http://localhost:3000'
 const PROPS = [
-  'display', 'color', 'backgroundColor', 'borderTopColor', 'borderTopStyle', 'borderTopWidth',
-  'borderTopLeftRadius', 'paddingTop', 'paddingLeft', 'marginTop', 'marginBottom', 'rowGap',
-  'fontSize', 'fontWeight', 'lineHeight', 'textDecorationLine',
+  'display',
+  'color',
+  'backgroundColor',
+  'borderTopColor',
+  'borderTopStyle',
+  'borderTopWidth',
+  'borderTopLeftRadius',
+  'paddingTop',
+  'paddingLeft',
+  'marginTop',
+  'marginBottom',
+  'rowGap',
+  'fontSize',
+  'fontWeight',
+  'lineHeight',
+  'textDecorationLine',
 ]
 
 const browser = await chromium.launch()
@@ -36,9 +49,12 @@ for (const path of ['/', '/tasks/1', '/tasks/new']) {
         return `${prop}=${value}`
       })
       // 枠線がなければ、枠の色と線の種類は見えないので比べない
-      const visible = style.borderTopWidth === '0px'
-        ? values.filter((value) => !value.startsWith('borderTopColor') && !value.startsWith('borderTopStyle'))
-        : values
+      const visible =
+        style.borderTopWidth === '0px'
+          ? values.filter(
+              (value) => !value.startsWith('borderTopColor') && !value.startsWith('borderTopStyle'),
+            )
+          : values
       const rect = [box.x, box.y, box.width, box.height].map(Math.round).join(',')
       return `${element.tagName.toLowerCase()} rect=${rect} ${visible.join(' ')}`
     })

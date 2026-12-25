@@ -73,6 +73,8 @@ const state = await page.evaluate(() => ({
   theme: document.documentElement.dataset.theme ?? 'なし',
   background: getComputedStyle(document.body).backgroundColor,
 }))
-console.log(`JavaScript のファイルを止めた状態: data-theme=${state.theme} 背景=${await toHex(page, state.background)}`)
+console.log(
+  `JavaScript のファイルを止めた状態: data-theme=${state.theme} 背景=${await toHex(page, state.background)}`,
+)
 
 await browser.close()

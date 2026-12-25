@@ -8,7 +8,12 @@ const RUNS = 5
 
 const commands = [
   { name: 'eslint（no-restricted-imports あり）', bin: 'eslint', args: ['.'] },
-  { name: 'eslint（boundaries の設定）', bin: 'eslint', args: ['-c', 'eslint.boundaries.config.mjs', '.'], needs: 'eslint.boundaries.config.mjs' },
+  {
+    name: 'eslint（boundaries の設定）',
+    bin: 'eslint',
+    args: ['-c', 'eslint.boundaries.config.mjs', '.'],
+    needs: 'eslint.boundaries.config.mjs',
+  },
   { name: 'depcruise src', bin: 'depcruise', args: ['src'], needs: '.dependency-cruiser.cjs' },
   { name: 'knip', bin: 'knip', args: [] },
 ]
