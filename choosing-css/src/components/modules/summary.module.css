@@ -1,7 +1,0 @@
-/* task-card.module.css と同じ .card という名前を、わざと使う */
-.card {
-  margin-top: 16px;
-  padding: 8px;
-  text-align: center;
-  border: 1px solid #d1d5db;
-}

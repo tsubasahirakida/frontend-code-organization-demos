@@ -1,0 +1,13 @@
+import { getTasks } from '@/features/tasks/api/tasks'
+import { FilterableTaskList } from '@/features/tasks/components/filterable-task-list'
+
+export default async function Page() {
+  const tasks = await getTasks()
+
+  return (
+    <>
+      <h1 className="page-title">タスク一覧</h1>
+      <FilterableTaskList tasks={tasks} />
+    </>
+  )
+}
