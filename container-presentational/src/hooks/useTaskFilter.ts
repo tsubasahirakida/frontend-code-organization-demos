@@ -3,7 +3,8 @@ import type { Task } from '@/types/task'
 
 export type StatusFilter = 'all' | Task['status']
 
-export function useTaskFilter(tasks: Task[]) {
+// Task そのものでなくても、絞り込みに使う status と title があれば受け取れる
+export function useTaskFilter<T extends Pick<Task, 'status' | 'title'>>(tasks: T[]) {
   const [status, setStatus] = useState<StatusFilter>('all')
   const [keyword, setKeyword] = useState('')
 
