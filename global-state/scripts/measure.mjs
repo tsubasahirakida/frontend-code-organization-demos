@@ -1,4 +1,5 @@
-// ルートごとに、ブラウザに届く JS と CSS の大きさを足す(第4章と同じ測り方)
+// ルートごとに、HTML が参照する JS と CSS の大きさを足す
+// 第4章のスクリプトがもと。第4章と違い、リンクの先読み分は足さない
 // 使い方: npm run build と npm run start のあと、別のターミナルで
 //   node scripts/measure.mjs http://localhost:3000
 //
