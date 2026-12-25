@@ -1,13 +1,5 @@
 import { connection } from 'next/server'
-
-export type Task = {
-  id: string
-  title: string
-  status: 'todo' | 'doing' | 'done'
-  priority: 'low' | 'medium' | 'high'
-  dueDate: string | null
-  createdAt: string
-}
+import type { Task } from '@/types/task'
 
 // DB の代わりの配列。サーバを再起動すると、この初期データに戻る
 const tasks: Task[] = [

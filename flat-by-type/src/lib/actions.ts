@@ -2,14 +2,8 @@
 
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
-import { insertTask, updateTaskStatus, type Task } from './tasks'
-
-export type FormState = {
-  error: string | null
-  title: string
-  dueDate: string
-  priority: Task['priority']
-}
+import type { FormState, Task } from '@/types/task'
+import { insertTask, updateTaskStatus } from './tasks'
 
 export async function createTask(_prevState: FormState, formData: FormData): Promise<FormState> {
   const title = String(formData.get('title') ?? '').trim()

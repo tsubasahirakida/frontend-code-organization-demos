@@ -9,6 +9,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | フォルダ | 章 | 内容 |
 | --- | --- | --- |
 | `map/` | 第1章 管理するものを5つに分ける | 置き場所を考えずに書いた版。以降の章の出発点 |
+| `flat-by-type/` | 第2章 種類で分ける | `components/` `hooks/` `lib/` `types/` に分けた版にラベルを追加。ラベル追加前後はタグ `flat-by-type-before-labels`、`flat-by-type-labels` |
 
 ## 動かし方
 
