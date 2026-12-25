@@ -1,5 +1,5 @@
 import { getTasks } from '@/lib/tasks'
-import TaskList from './TaskList'
+import { TaskList } from './TaskList'
 
 export default async function Page() {
   const tasks = await getTasks()

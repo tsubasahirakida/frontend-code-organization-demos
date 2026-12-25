@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import type { Task } from '@/lib/tasks'
 
-export default function TaskList({ tasks }: { tasks: Task[] }) {
+export function TaskList({ tasks }: { tasks: Task[] }) {
   const [status, setStatus] = useState<'all' | Task['status']>('all')
   const [keyword, setKeyword] = useState('')
 
