@@ -11,6 +11,8 @@ export default definePreview({
   parameters: {
     // Storybook の余白をなくし、下の decorator の地の色を端まで出す
     layout: 'fullscreen',
+    // アクセシビリティの違反があったら、テストを失敗させる(既定は 'todo')
+    a11y: { test: 'error' },
     controls: {
       matchers: {
         color: /(background|color)$/i,

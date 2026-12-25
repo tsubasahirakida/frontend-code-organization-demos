@@ -24,6 +24,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `variants/` | 第14章 見た目の種類を管理する | `Button` と `Badge` の種類を cva の表にした版。三項演算子、cva、tailwind-merge、tailwind-variants の比較はタグ `variants-compare`、完成版は `variants-cva` |
 | `storybook-what-for/` | 第15章 Storybook は何のためのものか | Storybook 11 を入れ、5つの状態を1ファイルの story にした版(`npm run storybook`)。手作りの `/preview` ページはコミット履歴で追える。タグ `storybook-what-for-done` |
 | `writing-stories/` | 第16章 story を書く | コンポーネントごとに story を書き、配色の切り替えを足した版。story を読むスクリプトは `scripts/read-stories.mjs` と `scripts/story-colors.mjs`。タグ `writing-stories-done` |
+| `storybook-testing/` | 第17章 story をテストにする | story に `play` を書き、アクセシビリティの違反でテストを失敗させる版(`npm run test-storybook`)。Vitest は 5 系。タグ `storybook-testing-done` |
 | `kinds-of-state/` | 第21章 状態の4種類 | `variants/` と同じアプリに、値がどこまで残るかを確かめる `scripts/lifetime.mjs` を足した版。タグ `kinds-of-state-done` |
 | `server-and-url-state/` | 第22章 サーバの状態と URL の状態 | 一覧の絞り込みを URL のクエリに移し、サーバで絞り込む版。nuqs で書き直した版はタグ `server-and-url-state-nuqs`、TanStack Query と `router.refresh` で取り直す実験は `server-and-url-state-live`、完成版は `server-and-url-state-done` |
 | `global-state/` | 第23章 グローバルな状態 | 追加と状態の変更の通知を Context で出す版。描画の回数を Context と Zustand で数える実験と、モジュールの変数のストアが共有される実験はタグ `global-state-lab`、完成版は `global-state-done` |
