@@ -23,6 +23,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `dark-mode/` | 第13章 ダークモード | `light-dark()` で色に暗いときの値を足し、OS・ライト・ダークの3択を付けた版。値を読むスクリプトは `scripts/`。OS に合わせるだけの版はタグ `dark-mode-system`、`<head>` のスクリプトがない版は `dark-mode-toggle-no-script`、完成版は `dark-mode-toggle` |
 | `variants/` | 第14章 見た目の種類を管理する | `Button` と `Badge` の種類を cva の表にした版。三項演算子、cva、tailwind-merge、tailwind-variants の比較はタグ `variants-compare`、完成版は `variants-cva` |
 | `kinds-of-state/` | 第21章 状態の4種類 | `variants/` と同じアプリに、値がどこまで残るかを確かめる `scripts/lifetime.mjs` を足した版。タグ `kinds-of-state-done` |
+| `server-and-url-state/` | 第22章 サーバの状態と URL の状態 | 一覧の絞り込みを URL のクエリに移し、サーバで絞り込む版。nuqs で書き直した版はタグ `server-and-url-state-nuqs`、TanStack Query と `router.refresh` で取り直す実験は `server-and-url-state-live`、完成版は `server-and-url-state-done` |
 
 ## 動かし方
 
