@@ -32,6 +32,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `server-and-url-state/` | 第22章 サーバの状態と URL の状態 | 一覧の絞り込みを URL のクエリに移し、サーバで絞り込む版。nuqs で書き直した版はタグ `server-and-url-state-nuqs`、TanStack Query と `router.refresh` で取り直す実験は `server-and-url-state-live`(裏のタブでは取り直さない形は `server-and-url-state-live-visibility`)、完成版は `server-and-url-state-final` |
 | `global-state/` | 第23章 グローバルな状態 | 追加と状態の変更の通知を Context で出す版。描画の回数を Context と Zustand で数える実験と、モジュールの変数のストアが共有される実験はタグ `global-state-lab`、完成版は `global-state-final`(JavaScript なしでも追加と状態の変更ができる形。通知の関数を直接呼ぶ最初の版は `global-state-done`) |
 | `eslint-flat-config/` | 第26章 ESLint の flat config | 生成された設定に、`await` の付け忘れを止める型つきのルールと `no-console` を足し、警告も失敗にする版(`npm run lint`)。時間を測るのは `scripts/time.mjs`。タグ `eslint-flat-config-done` |
+| `boundaries/` | 第28章 import の向きを検査する | `no-restricted-imports` で「共有 → `features/` の禁止」と「機能どうしの禁止」を足し、Knip で使っていないものと循環を調べる版(`npm run lint`、`npm run knip`)。eslint-plugin-boundaries と dependency-cruiser の設定はタグ `boundaries-compare`、違反を足した版は `boundaries-violations`、FSD の版に Steiger をかけたものは `boundaries-steiger`、`boundaries-steiger-violations`、完成版は `boundaries-done` |
 
 ## 動かし方
 
