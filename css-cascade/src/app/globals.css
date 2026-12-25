@@ -89,6 +89,12 @@ body {
   border-color: #2563eb;
 }
 
+/* 今の状態のボタンを青くしたい（詳細度 0-1-0） */
+.button-current {
+  color: #ffffff;
+  background: #2563eb;
+}
+
 .input {
   padding: 8px 12px;
   font: inherit;
