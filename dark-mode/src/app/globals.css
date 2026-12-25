@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+/*
+ * 意味の名前。コンポーネントは、ここで付けた名前だけを使う。
+ * 右辺は素の値の名前(Tailwind の既定のパレット)。
+ */
+@theme {
+  --color-background: var(--color-gray-50); /* ページの地の色 */
+  --color-surface: var(--color-white); /* カード、ヘッダー、入力欄の面 */
+  --color-subtle: var(--color-gray-100); /* 控えめな面(無効のボタン、未着手のバッジ) */
+  --color-foreground: var(--color-gray-800); /* 本文の文字 */
+  --color-muted: var(--color-gray-500); /* 補足の文字 */
+  --color-line: var(--color-gray-300); /* 枠線 */
+  --color-primary: var(--color-blue-600); /* 主な操作、リンク、選択中 */
+  --color-on-primary: var(--color-white); /* primary の面に載せる文字 */
+  --color-primary-subtle: var(--color-blue-100);
+  --color-success: var(--color-green-700);
+  --color-success-subtle: var(--color-green-100);
+  --color-warning: var(--color-amber-700);
+  --color-danger: var(--color-red-600); /* エラー、期限切れ、優先度が高い */
+  --color-on-danger: var(--color-white);
+
+  --radius-control: var(--radius-md); /* ボタン、入力欄 */
+  --radius-card: var(--radius-lg); /* カード、空の一覧 */
+
+  --text-page-title: var(--text-2xl);
+  --text-page-title--line-height: normal;
+  --text-page-title--font-weight: 700;
+}
