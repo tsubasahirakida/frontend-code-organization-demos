@@ -8,7 +8,7 @@ import http from 'node:http'
 import { gunzipSync } from 'node:zlib'
 
 const base = process.argv[2] ?? 'http://localhost:3000'
-const ROUTES = ['/', '/tasks/1', '/tasks/new']
+const ROUTES = ['/', '/tasks/1', '/tasks/new', '/live', '/refresh']
 
 function get(path) {
   return new Promise((resolve, reject) => {
