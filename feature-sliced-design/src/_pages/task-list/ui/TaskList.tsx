@@ -1,3 +1,4 @@
+import { TaskNewPage } from '@/_pages/task-new'
 import type { Task } from '@/entities/task'
 import { EmptyState } from '@/shared/ui'
 import { TaskCard } from './TaskCard'

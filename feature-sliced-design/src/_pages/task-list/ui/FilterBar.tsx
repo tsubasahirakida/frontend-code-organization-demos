@@ -1,4 +1,4 @@
-import { STATUS_TEXT } from '@/entities/task'
+import { STATUS_TEXT } from '@/entities/task/ui/taskText'
 import { Button, Select, TextField } from '@/shared/ui'
 import type { StatusFilter } from '../model/useTaskFilter'
 

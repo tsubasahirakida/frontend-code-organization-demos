@@ -1,3 +1,4 @@
+import type { Task } from '@/entities/task'
 import type { ReactNode } from 'react'
 
 // 色の名前。shared は上の層(entities)の型を import できない
