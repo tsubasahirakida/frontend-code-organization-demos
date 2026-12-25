@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { bodyClass } from '@/components/body-class'
 import { Header } from '@/components/header'
 import { themeScript } from '@/components/theme'
 import './globals.css'
@@ -15,7 +16,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="bg-background font-[system-ui,sans-serif] leading-[normal] text-foreground">
+      <body className={bodyClass}>
         <Header />
         <main className="mx-auto max-w-180 p-6">{children}</main>
       </body>
