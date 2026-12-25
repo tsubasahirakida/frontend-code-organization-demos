@@ -1,6 +1,6 @@
+import { SummaryBar } from '@/features/summary/components/summary-bar'
 import { getTasks } from '@/features/tasks/api/tasks'
 import { FilterableTaskList } from '@/features/tasks/components/filterable-task-list'
-import { SummaryBar } from '@/features/summary/components/summary-bar'
 import type { Task } from '@/features/tasks/types/task'
 import { STATUS_TEXT } from '@/features/tasks/utils/task-text'
 
