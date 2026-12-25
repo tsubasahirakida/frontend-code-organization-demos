@@ -8,7 +8,7 @@ export function TaskBadges({ task }: { task: Task }) {
     <div className="flex flex-wrap items-center gap-2">
       <Badge tone={task.status}>{STATUS_TEXT[task.status]}</Badge>
       <Badge tone={task.priority}>優先度 {PRIORITY_TEXT[task.priority]}</Badge>
-      {task.dueDate && <span className="text-xs/[normal] text-gray-500">期限 {task.dueDate}</span>}
+      {task.dueDate && <span className="text-xs/[normal] text-muted">期限 {task.dueDate}</span>}
       {isOverdue(task) && <Badge tone="overdue">期限切れ</Badge>}
       {task.labels.map((label) => (
         <Badge key={label}>#{label}</Badge>

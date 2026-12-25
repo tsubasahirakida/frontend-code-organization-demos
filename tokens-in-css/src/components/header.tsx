@@ -2,12 +2,12 @@ import Link from 'next/link'
 
 export function Header() {
   return (
-    <header className="flex items-center justify-between border-b border-gray-300 bg-white px-6 py-3">
-      <Link href="/" className="font-bold text-gray-800">
+    <header className="flex items-center justify-between border-b border-line bg-surface px-6 py-3">
+      <Link href="/" className="font-bold text-foreground">
         タスク管理
       </Link>
       <nav>
-        <Link href="/tasks/new" className="text-blue-600 underline">
+        <Link href="/tasks/new" className="text-primary underline">
           タスクを追加
         </Link>
       </nav>

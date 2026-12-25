@@ -6,11 +6,11 @@ type Props = ComponentProps<'button'> & {
 
 // クラス名は、文字列を組み立てず、完全な形で書く
 const base =
-  'cursor-pointer rounded-md border px-3 py-2 hover:border-blue-600 disabled:cursor-default disabled:border-gray-300 disabled:bg-gray-100 disabled:text-gray-500'
+  'cursor-pointer rounded-control border px-3 py-2 hover:border-primary disabled:cursor-default disabled:border-line disabled:bg-subtle disabled:text-muted'
 
 const variants = {
-  default: 'border-gray-300 bg-white text-gray-800',
-  primary: 'border-blue-600 bg-blue-600 text-white',
+  default: 'border-line bg-surface text-foreground',
+  primary: 'border-primary bg-primary text-on-primary',
 }
 
 export function Button({ variant = 'default', type = 'button', ...props }: Props) {

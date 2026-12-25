@@ -6,7 +6,7 @@ export default async function Page() {
 
   return (
     <>
-      <h1 className="mb-4 text-2xl/[normal] font-bold">タスク一覧</h1>
+      <h1 className="mb-4 text-page-title">タスク一覧</h1>
       <FilterableTaskList tasks={tasks} />
     </>
   )

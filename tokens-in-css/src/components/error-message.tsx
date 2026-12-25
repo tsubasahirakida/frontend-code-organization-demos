@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 export function ErrorMessage({ children }: { children: ReactNode }) {
   return (
-    <p className="text-red-600" role="alert">
+    <p className="text-danger" role="alert">
       {children}
     </p>
   )

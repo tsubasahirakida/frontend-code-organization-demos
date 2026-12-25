@@ -6,7 +6,7 @@ import { TaskBadges } from './task-badges'
 export function TaskCard({ task }: { task: Task }) {
   return (
     <Card as="li">
-      <Link href={`/tasks/${task.id}`} className="mb-2 block font-bold wrap-anywhere text-gray-800 underline">
+      <Link href={`/tasks/${task.id}`} className="mb-2 block font-bold wrap-anywhere text-foreground underline">
         {task.title}
       </Link>
       <TaskBadges task={task} />
