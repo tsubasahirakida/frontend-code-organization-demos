@@ -207,10 +207,3 @@
     color: #dc2626;
   }
 }
-
-@layer overrides {
-  .button-current {
-    color: #ffffff;
-    background: #2563eb;
-  }
-}
