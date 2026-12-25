@@ -1,9 +1,11 @@
 'use client'
 
+import { useRouter } from 'next/navigation'
 import { useActionState } from 'react'
 import { Button } from '@/components/button'
 import { cardClass } from '@/components/card'
 import { ErrorMessage } from '@/components/error-message'
+import { useNotify } from '@/components/notification'
 import { Select } from '@/components/select'
 import { TextField } from '@/components/text-field'
 import { createTask } from '../api/actions'
@@ -18,7 +20,19 @@ const initialState: FormState = {
 }
 
 export function TaskForm() {
-  const [state, formAction, isPending] = useActionState(createTask, initialState)
+  const router = useRouter()
+  const notify = useNotify()
+  const [state, formAction, isPending] = useActionState(
+    async (prevState: FormState, formData: FormData) => {
+      const result = await createTask(prevState, formData)
+      if (result.error === null) {
+        notify('タスクを追加しました')
+        router.push('/')
+      }
+      return result
+    },
+    initialState,
+  )
 
   return (
     <form action={formAction} className={`${cardClass} grid gap-4`}>

@@ -1,7 +1,6 @@
 'use server'
 
 import { revalidatePath } from 'next/cache'
-import { redirect } from 'next/navigation'
 import type { FormState, Task } from '../types/task'
 import { MAX_LABEL_LENGTH, MAX_LABELS, parseLabels } from '../utils/labels'
 import { insertTask, updateTaskStatus } from './tasks'
@@ -31,7 +30,8 @@ export async function createTask(_prevState: FormState, formData: FormData): Pro
 
   insertTask({ title, priority, dueDate: dueDate || null, labels })
   revalidatePath('/')
-  redirect('/')
+  // 通知を出してから移動したいので、移動はブラウザ側で行う
+  return { error: null, ...values }
 }
 
 export async function changeStatus(id: string, status: Task['status']) {
