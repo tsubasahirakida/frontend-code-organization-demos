@@ -2,7 +2,7 @@
 
 import { useTaskFilter } from '../hooks/useTaskFilter'
 import type { Task } from '../types/task'
-import { collectLabels } from '@/features/tasks'
+import { collectLabels } from '../utils/labels'
 import { FilterBar } from './FilterBar'
 import { TaskList } from './TaskList'
 
