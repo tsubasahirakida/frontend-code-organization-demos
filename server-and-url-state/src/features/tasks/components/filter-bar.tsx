@@ -1,7 +1,8 @@
+import type { Ref } from 'react'
 import { Button } from '@/components/button'
 import { Select } from '@/components/select'
 import { TextField } from '@/components/text-field'
-import type { StatusFilter } from '../hooks/use-task-filter'
+import type { StatusFilter } from '../utils/filter'
 import { STATUS_TEXT } from '../utils/task-text'
 
 const STATUS_OPTIONS: { value: StatusFilter; text: string }[] = [
@@ -14,8 +15,10 @@ const STATUS_OPTIONS: { value: StatusFilter; text: string }[] = [
 type Props = {
   status: StatusFilter
   onStatusChange: (status: StatusFilter) => void
-  keyword: string
-  onKeywordChange: (keyword: string) => void
+  keywordRef: Ref<HTMLInputElement>
+  defaultKeyword: string
+  onKeywordChange: () => void
+  onKeywordBlur: () => void
   labels: string[]
   label: string
   onLabelChange: (label: string) => void
@@ -24,8 +27,10 @@ type Props = {
 export function FilterBar({
   status,
   onStatusChange,
-  keyword,
+  keywordRef,
+  defaultKeyword,
   onKeywordChange,
+  onKeywordBlur,
   labels,
   label,
   onLabelChange,
@@ -42,11 +47,13 @@ export function FilterBar({
         </Button>
       ))}
       <TextField
+        ref={keywordRef}
         type="search"
         placeholder="キーワードで絞り込む"
         aria-label="キーワード"
-        value={keyword}
-        onChange={(e) => onKeywordChange(e.target.value)}
+        defaultValue={defaultKeyword}
+        onChange={onKeywordChange}
+        onBlur={onKeywordBlur}
       />
       <Select aria-label="ラベル" value={label} onChange={(e) => onLabelChange(e.target.value)}>
         <option value="">すべてのラベル</option>
