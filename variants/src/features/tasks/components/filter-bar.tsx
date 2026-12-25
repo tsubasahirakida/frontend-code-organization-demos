@@ -35,7 +35,7 @@ export function FilterBar({
       {STATUS_OPTIONS.map((option) => (
         <Button
           key={option.value}
-          variant={status === option.value ? 'primary' : 'default'}
+          variant={status === option.value ? 'primary' : 'secondary'}
           onClick={() => onStatusChange(option.value)}
         >
           {option.text}
