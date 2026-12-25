@@ -1,7 +1,7 @@
-import { Button } from '@/components/Button'
+import { Button } from '@/components/button'
 import { changeStatus } from '../api/actions'
 import type { Task } from '../types/task'
-import { STATUS_TEXT } from '../utils/taskText'
+import { STATUS_TEXT } from '../utils/task-text'
 
 const STATUSES: Task['status'][] = ['todo', 'doing', 'done']
 

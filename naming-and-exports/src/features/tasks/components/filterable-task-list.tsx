@@ -1,10 +1,10 @@
 'use client'
 
-import { useTaskFilter } from '../hooks/useTaskFilter'
+import { useTaskFilter } from '../hooks/use-task-filter'
 import type { Task } from '../types/task'
 import { collectLabels } from '../utils/labels'
-import { FilterBar } from './FilterBar'
-import { TaskList } from './TaskList'
+import { FilterBar } from './filter-bar'
+import { TaskList } from './task-list'
 
 export function FilterableTaskList({ tasks }: { tasks: Task[] }) {
   const { status, setStatus, keyword, setKeyword, label, setLabel, filteredTasks } =

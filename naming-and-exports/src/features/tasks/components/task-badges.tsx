@@ -1,7 +1,7 @@
-import { Badge } from '@/components/Badge'
+import { Badge } from '@/components/badge'
 import type { Task } from '../types/task'
-import { isOverdue } from '../utils/isOverdue'
-import { PRIORITY_TEXT, STATUS_TEXT } from '../utils/taskText'
+import { isOverdue } from '../utils/is-overdue'
+import { PRIORITY_TEXT, STATUS_TEXT } from '../utils/task-text'
 
 export function TaskBadges({ task }: { task: Task }) {
   return (
