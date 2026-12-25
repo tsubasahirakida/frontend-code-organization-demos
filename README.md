@@ -16,6 +16,7 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `features/` | 第6章 機能で分ける | タスク機能を `src/features/tasks/` にまとめた版にラベルを追加し、2つ目の機能 `features/summary/` を足した版。タグ `features-before-labels`、`features-labels`、`features-summary` |
 | `feature-sliced-design/` | 第7章 Feature-Sliced Design | FSD の層とスライスに作り変え、Next.js の `app/` をプロジェクトのルートに置いた版にラベルを追加。タグ `feature-sliced-design-before-labels`、`feature-sliced-design-labels` |
 | `choosing-structure/` | 第8章 4つの置き方を比べる | アプリはなし。4つの置き方のタグから数字を出すスクリプトと、その結果 |
+| `naming-and-exports/` | 第9章 ファイル名、export、index.ts | `features/` のラベル追加版のファイル名を kebab-case にした版。barrel の実験はタグ `naming-and-exports-barrel`、`-barrel-log`、`-barrel-sideeffects`、`-mixed-barrel`(ビルドが失敗する版)。完成版はタグ `naming-and-exports-kebab` |
 
 ## 動かし方
 
