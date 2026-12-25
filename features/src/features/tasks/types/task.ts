@@ -4,6 +4,7 @@ export type Task = {
   status: 'todo' | 'doing' | 'done'
   priority: 'low' | 'medium' | 'high'
   dueDate: string | null
+  labels: string[]
   createdAt: string
 }
 
@@ -12,4 +13,5 @@ export type FormState = {
   title: string
   dueDate: string
   priority: Task['priority']
+  labels: string
 }
