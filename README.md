@@ -34,8 +34,8 @@ Zenn の本「フロントエンドのコードを「置き場所」から学ぶ
 | `tsconfig/` | 第25章 tsconfig | Node.js で直接動かす `scripts/count-tasks.ts` を足し、`package.json` の `imports`(`#src/`)と `scripts/tsconfig.json` で型の検査を実行時にそろえた版(`npm run typecheck`、`node scripts/count-tasks.ts`)。`noUncheckedIndexedAccess` も足している。タグ `tsconfig-done` |
 | `eslint-flat-config/` | 第26章 ESLint の flat config | 生成された設定に、`await` の付け忘れを止める型つきのルールと `no-console` を足し、警告も失敗にする版(`npm run lint`)。時間を測るのは `scripts/time.mjs`。タグ `eslint-flat-config-done` |
 | `formatters-and-alternatives/` | 第27章 Prettier、Biome、Oxlint | Prettier と Tailwind のプラグインを足した版(`npm run format`、`npm run format:check`)。Biome と Oxlint の設定と、わざと崩した `sample.tsx` はタグ `formatters-and-alternatives-biome`、完成版は `formatters-and-alternatives-done` |
-| `boundaries/` | 第28章 import の向きを検査する | `no-restricted-imports` で「共有 → `features/` の禁止」と「機能どうしの禁止」を足し、Knip で使っていないものと循環を調べる版(`npm run lint`、`npm run knip`)。eslint-plugin-boundaries と dependency-cruiser の設定はタグ `boundaries-compare`、違反を足した版は `boundaries-violations`、FSD の版に Steiger をかけたものは `boundaries-steiger`、`boundaries-steiger-violations`、完成版は `boundaries-done` |
-| `environment-and-hooks/` | 第29章 環境をそろえるファイルと Git フック | Node.js と npm の版、改行、書き方をそろえるファイルと、`npm run check`、husky と lint-staged を足した版。フックはこのリポジトリでは動かない(`.git` がルートにあるため)ので、フォルダを別の場所にコピーして `git init` して試す。`ci.example.yml` は GitHub Actions の例で、実行していない。タグ `environment-and-hooks-done` |
+| `boundaries/` | 第28章 import の向きを検査する | `no-restricted-imports` で「共有 → `features/` の禁止」と「機能どうしの禁止」を足し、Knip で使っていないものと循環を調べる版(`npm run lint`、`npm run knip`)。eslint-plugin-boundaries と dependency-cruiser の設定はタグ `boundaries-compare`、違反を足した版は `boundaries-violations`、入口から届かないファイルを dependency-cruiser で探す設定を足したものは `boundaries-reachable`、FSD の版に Steiger をかけたものは `boundaries-steiger`、`boundaries-steiger-violations`、完成版は `boundaries-final` |
+| `environment-and-hooks/` | 第29章 環境をそろえるファイルと Git フック | Node.js と npm の版、改行、書き方をそろえるファイルと、`npm run check`、husky と lint-staged を足した版。フックはこのリポジトリでは動かない(`.git` がルートにあるため)ので、フォルダを別の場所にコピーして `git init` して試す。`ci.example.yml` は GitHub Actions の例で、実行していない。完成版はタグ `environment-and-hooks-final` |
 
 ## 動かし方
 
